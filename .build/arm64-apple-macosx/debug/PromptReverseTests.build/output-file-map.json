@@ -1,0 +1,47 @@
+{
+  "": {
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/primary.swiftdeps"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Tests/PromptReverseTests/EncryptionServiceTests.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/EncryptionServiceTests.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/EncryptionServiceTests.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/EncryptionServiceTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/EncryptionServiceTests.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/EncryptionServiceTests.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Tests/PromptReverseTests/HistoryStoreTests.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/HistoryStoreTests.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/HistoryStoreTests.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/HistoryStoreTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/HistoryStoreTests.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/HistoryStoreTests.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Tests/PromptReverseTests/ImageAnalyzerTests.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ImageAnalyzerTests.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ImageAnalyzerTests.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ImageAnalyzerTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ImageAnalyzerTests.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ImageAnalyzerTests.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Tests/PromptReverseTests/ProviderMetadataTests.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ProviderMetadataTests.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ProviderMetadataTests.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ProviderMetadataTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ProviderMetadataTests.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ProviderMetadataTests.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Tests/PromptReverseTests/ProviderValidationTests.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ProviderValidationTests.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ProviderValidationTests.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ProviderValidationTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ProviderValidationTests.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/ProviderValidationTests.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Tests/PromptReverseTests/TextInputKeyCommandTests.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/TextInputKeyCommandTests.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/TextInputKeyCommandTests.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/TextInputKeyCommandTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/TextInputKeyCommandTests.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverseTests.build/TextInputKeyCommandTests.dia"
+  }
+}

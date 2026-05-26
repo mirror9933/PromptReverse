@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReversePackageTests.build/primary.swiftdeps"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReversePackageTests.derived/runner.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReversePackageTests.build/runner.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReversePackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReversePackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReversePackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReversePackageTests.build/runner.dia"
+  }
+}

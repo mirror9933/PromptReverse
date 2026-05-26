@@ -1,0 +1,180 @@
+{
+  "": {
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/primary.swiftdeps"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/AppState.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/AppState.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/AppState.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/AppState~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/AppState.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/AppState.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Models/HistoryEntry.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryEntry.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryEntry.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryEntry~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryEntry.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryEntry.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Models/ImageInfo.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ImageInfo.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ImageInfo.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ImageInfo~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ImageInfo.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ImageInfo.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Models/ProviderConfig.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderConfig.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderConfig.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderConfig~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderConfig.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderConfig.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Models/ReverseResult.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ReverseResult.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ReverseResult.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ReverseResult~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ReverseResult.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ReverseResult.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/PromptReverseApp.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/PromptReverseApp.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/PromptReverseApp.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/PromptReverseApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/PromptReverseApp.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/PromptReverseApp.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Providers/LLMProvider.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/LLMProvider.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/LLMProvider.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/LLMProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/LLMProvider.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/LLMProvider.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Providers/OpenAICompatibleProvider.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/OpenAICompatibleProvider.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/OpenAICompatibleProvider.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/OpenAICompatibleProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/OpenAICompatibleProvider.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/OpenAICompatibleProvider.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Providers/ProviderMetadata.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderMetadata.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderMetadata.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderMetadata~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderMetadata.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderMetadata.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Providers/ProviderPresets.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderPresets.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderPresets.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderPresets~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderPresets.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderPresets.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Providers/ProviderRegistry.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderRegistry.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderRegistry.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderRegistry~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderRegistry.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderRegistry.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Providers/ProviderValidation.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderValidation.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderValidation.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderValidation~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderValidation.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ProviderValidation.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Services/EncryptionService.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/EncryptionService.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/EncryptionService.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/EncryptionService~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/EncryptionService.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/EncryptionService.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Services/HistoryStore.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryStore.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryStore.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryStore.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryStore.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Services/ImageAnalyzer.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ImageAnalyzer.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ImageAnalyzer.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ImageAnalyzer~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ImageAnalyzer.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ImageAnalyzer.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Services/PromptReverser.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/PromptReverser.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/PromptReverser.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/PromptReverser~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/PromptReverser.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/PromptReverser.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Services/TextInputCommandRouter.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/TextInputCommandRouter.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/TextInputCommandRouter.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/TextInputCommandRouter~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/TextInputCommandRouter.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/TextInputCommandRouter.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Views/ContentView.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ContentView.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ContentView.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ContentView.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Views/DropZone.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/DropZone.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/DropZone.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/DropZone~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/DropZone.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/DropZone.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Views/FloatingWindowConfig.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/FloatingWindowConfig.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/FloatingWindowConfig.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/FloatingWindowConfig~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/FloatingWindowConfig.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/FloatingWindowConfig.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Views/HistoryDrawer.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryDrawer.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryDrawer.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryDrawer~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryDrawer.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/HistoryDrawer.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Views/ResultView.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ResultView.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ResultView.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ResultView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ResultView.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ResultView.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Views/SafeTextField.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/SafeTextField.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/SafeTextField.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/SafeTextField~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/SafeTextField.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/SafeTextField.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Views/SettingsSheet.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/SettingsSheet.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/SettingsSheet.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/SettingsSheet~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/SettingsSheet.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/SettingsSheet.dia"
+  },
+  "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/Sources/Views/ToastModifier.swift": {
+    "dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ToastModifier.d",
+    "object": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ToastModifier.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ToastModifier~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ToastModifier.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/Tooltip extraction/PromptReverse/.build/arm64-apple-macosx/debug/PromptReverse.build/ToastModifier.dia"
+  }
+}

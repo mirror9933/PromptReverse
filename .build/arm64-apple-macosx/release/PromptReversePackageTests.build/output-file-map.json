@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReversePackageTests.build/PromptReversePackageTests.d",
+    "object": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReversePackageTests.build/PromptReversePackageTests.o",
+    "swift-dependencies": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReversePackageTests.build/primary.swiftdeps"
+  },
+  "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReversePackageTests.derived/runner.swift": {
+    "object": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReversePackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReversePackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReversePackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReversePackageTests.build/runner.dia"
+  }
+}

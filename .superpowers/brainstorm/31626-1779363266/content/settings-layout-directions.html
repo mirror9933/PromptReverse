@@ -1,0 +1,93 @@
+<h2>设置页重做方向</h2>
+<p class="subtitle">先选信息架构和交互方式。下面三种都保留现有能力：Provider、API Key、Base URL、模型、参数、系统提示词、启用状态。</p>
+
+<div class="cards">
+  <div class="card" data-choice="inspector" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="height:260px;border:1px solid #d7dde6;border-radius:14px;overflow:hidden;background:#f8fafc;color:#182033;font:12px -apple-system,BlinkMacSystemFont,sans-serif;">
+        <div style="height:30px;background:#edf1f6;display:flex;align-items:center;padding:0 12px;font-weight:700;">模型设置</div>
+        <div style="display:grid;grid-template-columns:132px 1fr;height:230px;">
+          <div style="border-right:1px solid #d7dde6;background:#f3f6fa;padding:8px;display:flex;flex-direction:column;gap:6px;">
+            <div style="padding:8px;border-radius:8px;background:#fff;border:1px solid #d7dde6;font-weight:700;">Claude <span style="float:right;color:#22a06b;">●</span></div>
+            <div style="padding:8px;border-radius:8px;">OpenAI</div>
+            <div style="padding:8px;border-radius:8px;">Gemini</div>
+            <div style="padding:8px;border-radius:8px;">通义千问</div>
+            <div style="margin-top:auto;padding:7px;border-radius:8px;background:#e8eef8;text-align:center;">+ 自定义</div>
+          </div>
+          <div style="padding:12px;display:flex;flex-direction:column;gap:9px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;"><b>Claude</b><span style="background:#e7f7ee;color:#168454;padding:3px 8px;border-radius:999px;">已启用</span></div>
+            <div style="height:30px;border:1px solid #cfd7e3;border-radius:7px;background:#fff;display:flex;align-items:center;padding:0 8px;color:#667085;">API Key</div>
+            <div style="height:30px;border:1px solid #cfd7e3;border-radius:7px;background:#fff;display:flex;align-items:center;padding:0 8px;color:#667085;">claude-sonnet-4-6</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+              <div style="height:44px;border:1px solid #d7dde6;border-radius:8px;background:#fff;padding:7px;">温度<br><b>0.7</b></div>
+              <div style="height:44px;border:1px solid #d7dde6;border-radius:8px;background:#fff;padding:7px;">Token<br><b>4096</b></div>
+            </div>
+            <div style="flex:1;border:1px solid #cfd7e3;border-radius:8px;background:#fff;padding:8px;color:#667085;">系统提示词...</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A. 左侧 Provider 列表 + 右侧详情</h3>
+      <p>最像 macOS 偏好设置。适合 Provider 很多、需要快速切换配置的工具。我推荐这个。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="sections" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="height:260px;border:1px solid #d7dde6;border-radius:14px;background:#f8fafc;color:#182033;font:12px -apple-system,BlinkMacSystemFont,sans-serif;padding:12px;box-sizing:border-box;">
+        <div style="font-weight:700;margin-bottom:10px;">设置</div>
+        <div style="display:flex;gap:8px;margin-bottom:10px;">
+          <div style="padding:6px 10px;border-radius:999px;background:#182033;color:#fff;">国际</div>
+          <div style="padding:6px 10px;border-radius:999px;background:#e8eef8;">国产</div>
+          <div style="padding:6px 10px;border-radius:999px;background:#e8eef8;">聚合</div>
+        </div>
+        <div style="display:grid;gap:8px;">
+          <div style="border:1px solid #d7dde6;border-radius:10px;background:#fff;padding:10px;">
+            <b>Claude</b><span style="float:right;color:#22a06b;">已启用</span>
+            <div style="height:8px"></div>
+            <div style="height:24px;background:#f1f4f8;border-radius:6px;"></div>
+          </div>
+          <div style="border:1px solid #d7dde6;border-radius:10px;background:#fff;padding:10px;">
+            <b>OpenAI</b><span style="float:right;color:#98a2b3;">未配置</span>
+            <div style="height:8px"></div>
+            <div style="height:24px;background:#f1f4f8;border-radius:6px;"></div>
+          </div>
+          <div style="border:1px solid #d7dde6;border-radius:10px;background:#fff;padding:10px;">
+            <b>Gemini</b><span style="float:right;color:#22a06b;">已启用</span>
+            <div style="height:8px"></div>
+            <div style="height:24px;background:#f1f4f8;border-radius:6px;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B. 分组卡片列表</h3>
+      <p>浏览所有厂商状态很直观，但编辑深度配置会展开很多内容，窗口容易变长。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="wizard" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="height:260px;border:1px solid #d7dde6;border-radius:14px;overflow:hidden;background:#f8fafc;color:#182033;font:12px -apple-system,BlinkMacSystemFont,sans-serif;">
+        <div style="height:36px;background:#edf1f6;display:flex;align-items:center;gap:8px;padding:0 12px;">
+          <span style="background:#182033;color:#fff;border-radius:50%;width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center;">1</span>选择厂商
+          <span style="color:#98a2b3;">→</span><span>填写密钥</span><span style="color:#98a2b3;">→</span><span>测试</span>
+        </div>
+        <div style="padding:16px;">
+          <div style="font-weight:700;font-size:15px;margin-bottom:12px;">选择你要配置的模型服务</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+            <div style="height:58px;border:2px solid #182033;border-radius:10px;background:#fff;padding:9px;"><b>Claude</b><br><span style="color:#667085;">推荐</span></div>
+            <div style="height:58px;border:1px solid #d7dde6;border-radius:10px;background:#fff;padding:9px;"><b>OpenAI</b><br><span style="color:#667085;">通用</span></div>
+            <div style="height:58px;border:1px solid #d7dde6;border-radius:10px;background:#fff;padding:9px;"><b>Gemini</b><br><span style="color:#667085;">兼容</span></div>
+            <div style="height:58px;border:1px solid #d7dde6;border-radius:10px;background:#fff;padding:9px;"><b>自定义</b><br><span style="color:#667085;">高级</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C. 配置向导</h3>
+      <p>对新手最友好，能加“测试连接”。但频繁调参数会慢，不适合作为唯一设置页。</p>
+    </div>
+  </div>
+</div>

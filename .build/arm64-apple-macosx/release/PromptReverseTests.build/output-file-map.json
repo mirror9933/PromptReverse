@@ -1,0 +1,43 @@
+{
+  "": {
+    "dependencies": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/PromptReverseTests.d",
+    "object": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/PromptReverseTests.o",
+    "swift-dependencies": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/primary.swiftdeps"
+  },
+  "/Users/mirror/agent/Project/PromptReverse/Tests/PromptReverseTests/EncryptionServiceTests.swift": {
+    "object": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/EncryptionServiceTests.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/EncryptionServiceTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/EncryptionServiceTests.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/EncryptionServiceTests.dia"
+  },
+  "/Users/mirror/agent/Project/PromptReverse/Tests/PromptReverseTests/HistoryStoreTests.swift": {
+    "object": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/HistoryStoreTests.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/HistoryStoreTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/HistoryStoreTests.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/HistoryStoreTests.dia"
+  },
+  "/Users/mirror/agent/Project/PromptReverse/Tests/PromptReverseTests/ImageAnalyzerTests.swift": {
+    "object": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/ImageAnalyzerTests.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/ImageAnalyzerTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/ImageAnalyzerTests.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/ImageAnalyzerTests.dia"
+  },
+  "/Users/mirror/agent/Project/PromptReverse/Tests/PromptReverseTests/ProviderMetadataTests.swift": {
+    "object": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/ProviderMetadataTests.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/ProviderMetadataTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/ProviderMetadataTests.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/ProviderMetadataTests.dia"
+  },
+  "/Users/mirror/agent/Project/PromptReverse/Tests/PromptReverseTests/ProviderValidationTests.swift": {
+    "object": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/ProviderValidationTests.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/ProviderValidationTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/ProviderValidationTests.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/ProviderValidationTests.dia"
+  },
+  "/Users/mirror/agent/Project/PromptReverse/Tests/PromptReverseTests/TextInputKeyCommandTests.swift": {
+    "object": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/TextInputKeyCommandTests.swift.o",
+    "swiftmodule": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/TextInputKeyCommandTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/TextInputKeyCommandTests.swiftdeps",
+    "diagnostics": "/Users/mirror/agent/Project/PromptReverse/.build/arm64-apple-macosx/release/PromptReverseTests.build/TextInputKeyCommandTests.dia"
+  }
+}
