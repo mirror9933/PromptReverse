@@ -40,7 +40,7 @@ swift run
 
 ## 常见问题
 
-### 没有开发者证书DMG安装包如何打开？
+### DMG安装包如何打开？
 
 1. 下载 `PromptReverse.dmg` 并双击挂载
 2. 将 `PromptReverse.app` 拖入 `Applications` 文件夹
